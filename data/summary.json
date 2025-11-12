@@ -1,0 +1,18 @@
+{
+  "highest_requests": {
+    "name": "",
+    "number": 0
+  },
+  "lowest_requests": {
+    "name": "",
+    "number": 0
+  },
+  "highest_handeling_time": {
+    "name": "",
+    "number": 0
+  },
+  "lowest": {
+    "name": "",
+    "number": 0
+  }
+}
